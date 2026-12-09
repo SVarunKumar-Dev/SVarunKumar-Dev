@@ -1,4 +1,4 @@
-# Hi, I'm [Varun Kumar] 👋
+# Hi, I'm Varun Kumar 👋
 
 Welcome to my GitHub profile! I'm a passionate **Flutter Developer** with a solid background in **Laravel** for API development. I specialize in creating sleek, responsive mobile apps and building robust APIs for seamless integration. I enjoy building real-world applications and learning new technologies to improve my skills. I’m always excited to collaborate on open-source projects or create solutions that make an impact.
 
@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I'm a passionate **Flutter Developer** with a soli
 
 ## 💻 Recent Projects
 
-### 1. **[Home Grow]**
+### 1. **Home Grow**
 
 A robust e-commerce app built with **Flutter** and **Laravel** for backend APIs, offering features like user authentication, product browsing, a seamless shopping cart experience, and secure payment gateway integration. Designed to provide a smooth shopping experience while ensuring scalability, security, and efficiency for users and administrators.
 
