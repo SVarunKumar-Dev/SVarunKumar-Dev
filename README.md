@@ -13,13 +13,13 @@ Welcome to my GitHub profile! I'm a passionate **Flutter Developer** with a soli
 
 - **Languages**: Dart, Java, Kotlin
 - **Frameworks**: Flutter, Laravel
-- **Tools**: Android Studio, Visual Studio Code, Git, Postman, Figma, Xcode, Xampp
+- **Tools**: Android Studio, Visual Studio Code, Git, Postman, Figma, Xcode, XAMPP
 - **Databases**: Firebase Firestore, SQLite, MySQL
 - **CI/CD**: GitHub Actions
 
 ## 💻 Recent Projects
 
-### 1. **[Home Grow](https://play.google.com/store/apps/details?id=com.homegrowenterprise.homegrow)**
+### 1. **[Home Grow]**
 
 A robust e-commerce app built with **Flutter** and **Laravel** for backend APIs, offering features like user authentication, product browsing, a seamless shopping cart experience, and secure payment gateway integration. Designed to provide a smooth shopping experience while ensuring scalability, security, and efficiency for users and administrators.
 
@@ -30,13 +30,13 @@ This project is a communication platform for organizations or construction teams
 ## 🌱 Currently Learning
 
 - **Flutter for Web**: Expanding my Flutter knowledge to include web development.
-- **Advanced Laravel**: Deep diving into Laravel’s advanced features such as queues, broadcasting, and task scheduling.
+- **Advanced Laravel**: Deep-diving into Laravel’s advanced features such as queues, broadcasting, and task scheduling.
 
 ## 👯 Let's Connect!
 
 Feel free to connect with me for collaboration opportunities or open-source contributions:
 
-- 🌐 **[Portfolio](https://varunkumardev.tech/)**
+- 🌐 **[Portfolio]**
 - 📧 **[Email to: SVarunKumar](mailto:svarunkumar.dev@gmail.com)**
 - 🌱 **[LinkedIn](https://linkedin.com/in/varun-kumar-mcmxcvi)**
 
